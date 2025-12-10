@@ -1,0 +1,58 @@
+{
+  "usuarios": [
+    {
+      "id": "",
+      "nome": "khgsdjhas",
+      "email": "dudubarra7@gmail.com",
+      "senha": "dudu132",
+      "status": "inativo"
+    },
+    {
+      "id": "",
+      "nome": "khgsdjhas",
+      "email": "dudubarra7@gmail.com",
+      "senha": "dudu132",
+      "status": "inativo"
+    }
+  ],
+  "filmes": [],
+  "salas": [],
+  "sessoes": [],
+  "lanches": [],
+  "pedidos": [
+    {
+      "id": "5ded",
+      "sessaoId": "a8d9",
+      "qtInteira": 1,
+      "qtMeia": 2,
+      "ingressos": [
+        {
+          "sessaoId": "a8d9",
+          "tipo": "inteira",
+          "valor": 20
+        },
+        {
+          "sessaoId": "a8d9",
+          "tipo": "meia",
+          "valor": 10
+        },
+        {
+          "sessaoId": "a8d9",
+          "tipo": "meia",
+          "valor": 10
+        }
+      ],
+      "lanches": [
+        {
+          "id": "f0b4",
+          "nome": "Combo Pipoca + Refrigerante",
+          "descricao": "Média",
+          "valorUnitario": 40,
+          "qtUnidade": 1,
+          "subtotal": 40
+        }
+      ],
+      "valorTotal": 80
+    }
+  ]
+}
